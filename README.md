@@ -116,6 +116,34 @@ Claude와 ChatGPT 업무용 워크스페이스는 zip을 풀지 않고 그대로
 
 서비스의 메뉴 이름은 자주 바뀝니다. 아래와 다르면 각 서비스의 도움말에서 "skills"를 찾아보십시오.
 
+
+### 터미널 AI 에이전트 (Claude Code, OpenAI Codex)
+
+**자동 설치.** 터미널에서 Claude Code나 Codex를 열고 이 주소를 주면서 설치를 부탁하면 알아서 받아 넣습니다: `https://github.com/inu4j/sermon-prep-assistant`
+
+> "이 스킬 설치해 줘"
+
+**수동 설치.** zip을 풀어 폴더를 옮깁니다.
+
+| 도구 | 폴더 | 준비물 |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | Pro 이상 유료 구독 또는 Claude Console API 크레딧 |
+| OpenAI Codex | `~/.agents/skills/` | ChatGPT Free 계정에서도 체험 한도 안에서 사용 가능 |
+
+```
+# Claude Code
+unzip sermon-prep-assistant.zip -d ~/.claude/skills
+
+# OpenAI Codex
+unzip sermon-prep-assistant.zip -d ~/.agents/skills
+```
+
+이렇게 풀면 `~/.claude/skills/sermon-prep-assistant/SKILL.md`처럼 폴더 안에 `SKILL.md`가 바로 있어야 합니다. `.../sermon-prep-assistant/sermon-prep-assistant/SKILL.md`처럼 폴더가 한 겹 더 겹치면 인식되지 않으니, 겹쳐 있으면 안쪽 폴더의 내용을 위로 옮기십시오. 압축 풀기 도구에서 마우스로 풀어 폴더를 옮겨도 결과는 같습니다.
+
+- **Claude Code:** 새 세션에서 `/sermon-prep-assistant`로 부르거나 그냥 말을 겁니다.
+- **Codex:** `/skills`로 목록에 나오는지 확인하고, `$sermon-prep-assistant`로 부르거나 그냥 말을 겁니다. 목록에 없으면 Codex를 다시 시작하십시오.
+  
+
 ### Claude (claude.ai 웹, 데스크톱·모바일 앱)
 
 **요금제.** Free·Pro·Max·Ultra 개인 계정에서 모두 쓸 수 있습니다. Team·Enterprise는 조직 관리자(Owner)가 조직 설정의 정책에서 **코드 실행과 스킬**을 허용해야 하며, 허용되지 않은 조직에서는 메뉴가 보이지 않습니다.
@@ -171,31 +199,6 @@ Claude와 ChatGPT 업무용 워크스페이스는 zip을 풀지 않고 그대로
 
 ([Google 도움말](https://support.google.com/gemini?p=pn_skills))
 
-### 터미널 AI 에이전트 (Claude Code, OpenAI Codex)
-
-**자동 설치.** 터미널에서 Claude Code나 Codex를 열고 이 주소를 주면서 설치를 부탁하면 알아서 받아 넣습니다: `https://github.com/inu4j/sermon-prep-assistant`
-
-> "이 스킬 설치해 줘"
-
-**수동 설치.** zip을 풀어 폴더를 옮깁니다.
-
-| 도구 | 폴더 | 준비물 |
-|---|---|---|
-| Claude Code | `~/.claude/skills/` | Pro 이상 유료 구독 또는 Claude Console API 크레딧 |
-| OpenAI Codex | `~/.agents/skills/` | ChatGPT Free 계정에서도 체험 한도 안에서 사용 가능 |
-
-```
-# Claude Code
-unzip sermon-prep-assistant.zip -d ~/.claude/skills
-
-# OpenAI Codex
-unzip sermon-prep-assistant.zip -d ~/.agents/skills
-```
-
-이렇게 풀면 `~/.claude/skills/sermon-prep-assistant/SKILL.md`처럼 폴더 안에 `SKILL.md`가 바로 있어야 합니다. `.../sermon-prep-assistant/sermon-prep-assistant/SKILL.md`처럼 폴더가 한 겹 더 겹치면 인식되지 않으니, 겹쳐 있으면 안쪽 폴더의 내용을 위로 옮기십시오. 압축 풀기 도구에서 마우스로 풀어 폴더를 옮겨도 결과는 같습니다.
-
-- **Claude Code:** 새 세션에서 `/sermon-prep-assistant`로 부르거나 그냥 말을 겁니다.
-- **Codex:** `/skills`로 목록에 나오는지 확인하고, `$sermon-prep-assistant`로 부르거나 그냥 말을 겁니다. 목록에 없으면 Codex를 다시 시작하십시오.
 
 ### 알아 두실 것
 
