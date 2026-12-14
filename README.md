@@ -11,7 +11,7 @@
 
 **[sermon-prep-assistant.zip 내려받기](https://github.com/inu4j/sermon-prep-assistant/releases/latest/download/sermon-prep-assistant.zip)**
 
-zip을 풀지 말고 그대로 올리면 됩니다. 설치 방법은 아래 [설치](#설치)에 있습니다.
+Claude와 ChatGPT 업무용 워크스페이스는 zip을 풀지 않고 그대로 올립니다. Gemini와 터미널 설치는 압축을 풀어 폴더째 넣습니다. 설치 방법은 아래 [설치](#설치)에 있습니다.
 
 ## 이 스킬이 하는 일
 
@@ -102,25 +102,100 @@ zip을 풀지 말고 그대로 올리면 됩니다. 설치 방법은 아래 [설
 
 ## 설치
 
-서비스의 메뉴 이름은 바뀔 수 있습니다. 아래와 다르면 각 서비스의 도움말에서 "skills"를 찾아보십시오.
+설치 방법은 쓰시는 서비스마다 다릅니다. 아래 표에서 쓰시는 곳을 찾아 그 절차를 따라 하십시오.
 
-### Claude (claude.ai, Claude 앱)
+| 쓰시는 곳 | 설치 방법 |
+|---|---|
+| Claude 웹·앱 | 설정에서 코드 실행을 켠 뒤 스킬 화면에서 zip을 올립니다 |
+| ChatGPT 업무용 워크스페이스 | Plugins > Skills에서 zip을 올립니다 |
+| ChatGPT Plus·Pro 개인 요금제 | 압축을 풀어 Custom GPT나 프로젝트에 등록합니다 |
+| ChatGPT Free 무료 요금제 | 새 대화창에 파일을 직접 첨부해 시작합니다 |
+| Gemini | 압축을 푼 `sermon-prep-assistant` 폴더를 올립니다 |
+| Claude Code | zip을 풀어 `~/.claude/skills/`에 폴더를 복사합니다 |
+| OpenAI Codex | zip을 풀어 `~/.agents/skills/`에 폴더를 복사합니다 |
 
-1. 왼쪽 메뉴의 **플러그인**으로 들어갑니다.
-2. **추가**를 누르고 내려받은 zip을 올립니다.
-3. 새 대화에서 "설교 준비 도와줘"라고 말을 겁니다.
+서비스의 메뉴 이름은 자주 바뀝니다. 아래와 다르면 각 서비스의 도움말에서 "skills"를 찾아보십시오.
 
-### Claude Code
+### Claude (claude.ai 웹, 데스크톱·모바일 앱)
 
-zip을 풀어 `sermon-prep-assistant` 폴더를 `~/.claude/skills/` 안에 넣습니다. 새 세션에서 `/sermon-prep-assistant`로 부르거나 그냥 말을 걸면 됩니다.
+**요금제.** Free·Pro·Max·Ultra 개인 계정에서 모두 쓸 수 있습니다. Team·Enterprise는 조직 관리자(Owner)가 조직 설정의 정책에서 **코드 실행과 스킬**을 허용해야 하며, 허용되지 않은 조직에서는 메뉴가 보이지 않습니다.
 
-### ChatGPT
+**먼저 켜 둘 것.** 스킬은 Claude의 코드 실행 환경에서 동작합니다. **Settings > Capabilities**(설정 > 기능)에서 **Code execution and file creation**(코드 실행 및 파일 생성, 화면에 따라 **Create and edit files**)을 먼저 켜십시오. 이것이 꺼져 있으면 **Customize > Skills** 메뉴가 나타나지 않거나 회색으로 보입니다.
 
-**Skills** 화면에서 **Create**를 누르고 **Upload from your computer**로 zip을 올립니다. ([OpenAI 도움말](https://help.openai.com/en/articles/20001066-skills-in-chatgpt))
+**설치.**
 
-### Gemini
+1. 사이드바에서 **Customize > Skills**로 갑니다. Customize가 없으면 **More** 안에 있고, 대신 **Plugins**가 보이면 **Plugins**로 들어갑니다.
+2. **+**를 누르고 **Upload a skill**을 고릅니다. Plugins 화면에서는 **Add > Upload skill**입니다.
+   - 화면 버전에 따라 이 버튼의 이름이 **Upload plugin**으로 되어 있기도 합니다. zip을 그대로 올려 스킬로 등록하는 같은 기능이니 그것을 누르십시오. 새로 만드는 **Create plugin**과는 다릅니다.
+3. 내려받은 `sermon-prep-assistant.zip`을 **압축을 풀지 않은 상태 그대로** 올립니다.
+4. 올린 스킬이 목록에 나오면 **켜 줍니다(Turn on / Enable)**. 꺼져 있으면 Claude가 그 스킬을 쓰지 않습니다.
+5. 새 대화에서 "설교 준비 도와줘"라고 말을 겁니다.
 
-Gemini 앱의 스킬은 같은 `SKILL.md` 형식을 받습니다. 웹이나 Mac 앱의 스킬 화면에서 파일을 올려 만듭니다. ([Google 도움말](https://support.google.com/gemini?p=pn_skills))
+자세한 안내는 [Claude 도움말](https://support.claude.com/en/articles/12512180-use-skills-in-claude)에 있습니다.
+
+### ChatGPT (웹, 앱)
+
+요금제에 따라 방법이 다릅니다.
+
+**Business · Enterprise · Healthcare · Edu 워크스페이스**
+
+1. 사이드바에서 **Plugins > Skills**로 갑니다.
+2. **Create**를 누르고 **Upload from your computer**로 `sermon-prep-assistant.zip`을 올립니다.
+3. 올린 스킬은 보안 검사를 거쳐 잠시 뒤 목록에 나타납니다. **Needs review**로 표시되면 화면의 안내를 한 번 확인하십시오.
+4. 대화에서 `@`로 스킬을 골라 부르거나 그냥 말을 걸면 됩니다.
+
+**Plus · Pro 개인 요금제**
+
+지금은 개인 요금제에 **Skills** 메뉴가 없습니다. zip의 압축을 푼 뒤 둘 중 하나로 등록하십시오.
+
+1. **Custom GPT 만들기:** GPT 만들기 화면에서 이름과 설명을 적고, **지침(Instructions)** 에 `SKILL.md`의 내용을 붙여 넣고, **지식(Knowledge)** 에 `references/` 폴더의 파일 5개를 올립니다.
+2. **프로젝트(Projects):** 새 프로젝트를 만들고 **프로젝트 지침**에 `SKILL.md`를, **파일**에 `references/` 파일 5개를 올립니다.
+
+이렇게 하면 대화를 새로 열어도 규칙이 남습니다.
+
+**Free 무료 요금제**
+
+스킬 메뉴도, GPT 만들기 메뉴도 없습니다. 압축을 푼 뒤 새 대화창에 `SKILL.md`와 필요한 `references/` 파일을 직접 첨부하고 "이 파일의 규칙대로 설교 준비를 도와줘"라고 시작하십시오. 대화를 새로 열 때마다 다시 첨부해야 규칙이 유지됩니다.
+
+([OpenAI 도움말](https://help.openai.com/en/articles/20001066-skills-in-chatgpt))
+
+### Gemini (웹, Mac 앱, 모바일 앱)
+
+1. gemini.google.com 왼쪽에서 **Customize**를 누릅니다. Customize가 없으면 **More** 안에 있습니다.
+2. 위쪽의 **Skills**로 들어가 **Create > Upload**를 누릅니다.
+3. **압축을 푼 `sermon-prep-assistant` 폴더 자체**를 올립니다.
+   - Gemini는 올린 폴더의 첫 폴더 안에 `SKILL.md`가 바로 있어야 합니다. 그래서 zip을 푼 뒤 `sermon-prep-assistant` 폴더를 그대로 올리는 것이 가장 확실합니다.
+   - zip을 그대로 올려 "SKILL.md를 찾을 수 없다"는 안내가 나오면, 같은 방법으로 압축을 풀어 폴더를 올리십시오.
+   - `SKILL.md`와 `references/` 파일 5개를 함께 올려 한 스킬로 묶어도 됩니다.
+4. 올린 뒤에는 대화에서 `/`를 눌러 스킬을 고르거나 그냥 말을 겁니다.
+
+([Google 도움말](https://support.google.com/gemini?p=pn_skills))
+
+### 터미널 AI 에이전트 (Claude Code, OpenAI Codex)
+
+**자동 설치.** 터미널에서 Claude Code나 Codex를 열고 이 주소를 주면서 설치를 부탁하면 알아서 받아 넣습니다: `https://github.com/inu4j/sermon-prep-assistant`
+
+> "이 스킬 설치해 줘"
+
+**수동 설치.** zip을 풀어 폴더를 옮깁니다.
+
+| 도구 | 폴더 | 준비물 |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | Pro 이상 유료 구독 또는 Claude Console API 크레딧 |
+| OpenAI Codex | `~/.agents/skills/` | ChatGPT Free 계정에서도 체험 한도 안에서 사용 가능 |
+
+```
+# Claude Code
+unzip sermon-prep-assistant.zip -d ~/.claude/skills
+
+# OpenAI Codex
+unzip sermon-prep-assistant.zip -d ~/.agents/skills
+```
+
+이렇게 풀면 `~/.claude/skills/sermon-prep-assistant/SKILL.md`처럼 폴더 안에 `SKILL.md`가 바로 있어야 합니다. `.../sermon-prep-assistant/sermon-prep-assistant/SKILL.md`처럼 폴더가 한 겹 더 겹치면 인식되지 않으니, 겹쳐 있으면 안쪽 폴더의 내용을 위로 옮기십시오. 압축 풀기 도구에서 마우스로 풀어 폴더를 옮겨도 결과는 같습니다.
+
+- **Claude Code:** 새 세션에서 `/sermon-prep-assistant`로 부르거나 그냥 말을 겁니다.
+- **Codex:** `/skills`로 목록에 나오는지 확인하고, `$sermon-prep-assistant`로 부르거나 그냥 말을 겁니다. 목록에 없으면 Codex를 다시 시작하십시오.
 
 ### 알아 두실 것
 
